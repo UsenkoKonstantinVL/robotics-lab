@@ -15,3 +15,7 @@ transport layer used by independent robotics nodes.
 
 Runnable demonstrations live under `examples/`. They show focused workflows
 without becoming part of the framework's public API.
+
+Policy learning workflows live under `learning/`. The first is the
+[`Go2 training path`](learning/go2/README.md), using an isolated upstream
+Unitree RL Mjlab environment and RSL-RL PPO.

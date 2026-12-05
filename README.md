@@ -41,9 +41,13 @@ Alternatively, use the container configuration in [`dev/`](dev/README.md).
 
 ## Current status
 
-The repository contains the initial project skeleton and a minimal `core`
-library used to verify the build and test pipeline. The first framework APIs
-will be driven by the first robot experiment.
+The repository contains a minimal `core` library, MuJoCo and Cyclone DDS
+dependency integrations, and a DDS car-control example. The first quadruped
+experiment uses Unitree Go2 with an isolated, pinned
+[`RL policy training workflow`](modules/learning/go2/README.md) based on
+Unitree RL Mjlab and RSL-RL PPO. The workflow supports training, Go2 simulation
+playback, and upstream ONNX export; integration with a Robotics Lab quadruped
+controller remains future work.
 
 ## Acknowledgment
 
